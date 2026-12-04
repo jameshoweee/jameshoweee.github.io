@@ -14595,3 +14595,14 @@ You Can See Everything|2026:
   runtime: 175
   countries:
   - United States
+In the Mood for Love|2000:
+  genres:
+  - Drama
+  - Romance
+  director: Wong Kar-wai
+  director_gender: 2
+  poster: https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg
+  runtime: 99
+  countries:
+  - Hong Kong SAR China
+  - France
