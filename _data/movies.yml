@@ -1556,7 +1556,7 @@
 - title: Zodiac
   year: 2007
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/27MO
@@ -1721,6 +1721,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/tdq4
+- title: Withnail & I
+  year: 1987
+  watched_date: ''
+  rating: 4.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/1Qa4
 - title: Winter's Bone
   year: 2010
   watched_date: ''
@@ -1791,6 +1798,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/7eQy
+- title: What Lies Beneath
+  year: 2000
+  watched_date: ''
+  rating: 4.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/26v8
 - title: Weapons
   year: 2025
   watched_date: ''
@@ -1976,7 +1990,7 @@
 - title: Up
   year: 2009
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/1OEc
@@ -2018,7 +2032,7 @@
 - title: 'Twin Peaks: The Return'
   year: 2017
   watched_date: ''
-  rating:
+  rating: 5.0
   liked: true
   rewatch: false
   url: https://boxd.it/hN9O
@@ -2036,6 +2050,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/27Qw
+- title: Twin Peaks
+  year: 1989
+  watched_date: ''
+  rating: 5.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/g8pk
 - title: Twilight
   year: 2008
   watched_date: ''
@@ -2134,6 +2155,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/4VSQ
+- title: Trainspotting
+  year: 1996
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/29XY
 - title: Training Day
   year: 2001
   watched_date: ''
@@ -2151,7 +2179,7 @@
 - title: Toy Story 4
   year: 2019
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/9ALu
@@ -2162,6 +2190,20 @@
   liked: true
   rewatch: false
   url: https://boxd.it/1WRe
+- title: Toy Story 2
+  year: 1999
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/29qq
+- title: Toy Story
+  year: 1995
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/29qA
 - title: 'Top Gun: Maverick'
   year: 2022
   watched_date: ''
@@ -2337,6 +2379,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/4WDW
+- title: The X-Files
+  year: 1998
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/29ta
 - title: The Worst Person in the World
   year: 2021
   watched_date: ''
@@ -2421,6 +2470,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/jPXA
+- title: The Usual Suspects
+  year: 1995
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/29XE
 - title: The Unbearable Weight of Massive Talent
   year: 2022
   watched_date: ''
@@ -2456,6 +2512,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/DdM
+- title: The Truman Show
+  year: 1998
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/18U8
 - title: The Tree of Life
   year: 2011
   watched_date: ''
@@ -2571,7 +2634,7 @@
 - title: The Social Network
   year: 2010
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/17ue
@@ -2589,6 +2652,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/fDFm
+- title: The Silence of the Lambs
+  year: 1991
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2aHW
 - title: The Shining
   year: 1980
   watched_date: ''
@@ -2596,6 +2666,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/29Nu
+- title: The Shawshank Redemption
+  year: 1994
+  watched_date: ''
+  rating: 5.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2aHi
 - title: The Shape of Water
   year: 2017
   watched_date: ''
@@ -2722,6 +2799,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/gzu2
+- title: The Others
+  year: 2001
+  watched_date: ''
+  rating: 4.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/27Po
 - title: The Other Guys
   year: 2010
   watched_date: ''
@@ -3124,7 +3208,7 @@
 - title: The Incredibles
   year: 2004
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/1XLm
@@ -3257,7 +3341,7 @@
 - title: The Hateful Eight
   year: 2015
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/8gw8
@@ -3303,6 +3387,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/2xZE
+- title: The Green Mile
+  year: 1999
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2agG
 - title: The Green Knight
   year: 2021
   watched_date: ''
@@ -3369,7 +3460,7 @@
 - title: The Girl with the Dragon Tattoo
   year: 2011
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/2Pa
@@ -3404,7 +3495,7 @@
 - title: The Game
   year: 1997
   watched_date: ''
-  rating:
+  rating: 5.0
   liked: true
   rewatch: false
   url: https://boxd.it/26vC
@@ -3677,7 +3768,7 @@
 - title: The Curious Case of Benjamin Button
   year: 2008
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/23Fk
@@ -3807,6 +3898,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/dZ1k
+- title: The Beach
+  year: 2000
+  watched_date: ''
+  rating: 3.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/27T6
 - title: The Batman
   year: 2022
   watched_date: ''
@@ -4059,6 +4157,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/dVI
+- title: Sunshine
+  year: 2007
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/28Xy
 - title: Sully
   year: 2016
   watched_date: ''
@@ -4097,7 +4202,7 @@
 - title: Steve Jobs
   year: 2015
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/araG
@@ -4426,7 +4531,7 @@
 - title: Slumdog Millionaire
   year: 2008
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/1S3E
@@ -4647,6 +4752,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/hDPg
+- title: Se7en
+  year: 1995
+  watched_date: ''
+  rating: 5.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/29zs
 - title: Scott Pilgrim vs. the World
   year: 2010
   watched_date: ''
@@ -4808,6 +4920,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/7T0y
+- title: Romeo + Juliet
+  year: 1996
+  watched_date: ''
+  rating: 4.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2ama
 - title: 'Rogue One: A Star Wars Story'
   year: 2016
   watched_date: ''
@@ -4878,6 +4997,13 @@
   liked: false
   rewatch: false
   url: https://boxd.it/28z2
+- title: Reservoir Dogs
+  year: 1992
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2agc
 - title: Requiem for a Dream
   year: 2000
   watched_date: ''
@@ -4951,10 +5077,17 @@
 - title: Ratatouille
   year: 2007
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/27ww
+- title: Rain Man
+  year: 1988
+  watched_date: ''
+  rating: 4.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2avw
 - title: Raiders of the Lost Ark
   year: 1981
   watched_date: ''
@@ -5235,6 +5368,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/hTha
+- title: Panic Room
+  year: 2002
+  watched_date: ''
+  rating: 4.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2490
 - title: Pan's Labyrinth
   year: 2006
   watched_date: ''
@@ -5504,7 +5644,7 @@
 - title: Nocturnal Animals
   year: 2016
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/bkFu
@@ -5672,7 +5812,7 @@
 - title: Mulholland Drive
   year: 2001
   watched_date: ''
-  rating:
+  rating: 5.0
   liked: true
   rewatch: false
   url: https://boxd.it/297o
@@ -5763,7 +5903,7 @@
 - title: Monsters, Inc.
   year: 2001
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/2a46
@@ -5907,6 +6047,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/2avG
+- title: Milk
+  year: 2008
+  watched_date: ''
+  rating: 4.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/1WZC
 - title: Mighty Aphrodite
   year: 1995
   watched_date: ''
@@ -6561,14 +6708,14 @@
 - title: 'Kill Bill: Vol. 2'
   year: 2004
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/2au4
 - title: 'Kill Bill: Vol. 1'
   year: 2003
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/70w
@@ -6775,6 +6922,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/ayYy
+- title: Jackie Brown
+  year: 1997
+  watched_date: ''
+  rating: 5.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2aVO
 - title: Jackie
   year: 2016
   watched_date: ''
@@ -6897,7 +7051,7 @@
 - title: Inside Out
   year: 2015
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/4KHC
@@ -6925,7 +7079,7 @@
 - title: Inglourious Basterds
   year: 2009
   watched_date: ''
-  rating:
+  rating: 5.0
   liked: true
   rewatch: false
   url: https://boxd.it/1JzG
@@ -6967,7 +7121,7 @@
 - title: Incredibles 2
   year: 2018
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/7IPg
@@ -7034,6 +7188,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/24Ys
+- title: I Saw the TV Glow
+  year: 2024
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/woVe
 - title: I Origins
   year: 2014
   watched_date: ''
@@ -7440,6 +7601,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/29FA
+- title: Good Will Hunting
+  year: 1997
+  watched_date: ''
+  rating: 5.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2ahY
 - title: Good Time
   year: 2017
   watched_date: ''
@@ -7457,7 +7625,7 @@
 - title: Gone Girl
   year: 2014
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/6hQu
@@ -7622,6 +7790,13 @@
   liked: false
   rewatch: false
   url: https://boxd.it/5cVs
+- title: Full Metal Jacket
+  year: 1987
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2a1Q
 - title: Fruitvale Station
   year: 2013
   watched_date: ''
@@ -7699,6 +7874,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/18do
+- title: Forrest Gump
+  year: 1994
+  watched_date: ''
+  rating: 5.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/728
 - title: Ford v Ferrari
   year: 2019
   watched_date: ''
@@ -7723,7 +7905,7 @@
 - title: Flight
   year: 2012
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/35Ca
@@ -7765,14 +7947,14 @@
 - title: Finding Nemo
   year: 2003
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/72i
 - title: Finding Dory
   year: 2016
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/4aAA
@@ -7807,7 +7989,7 @@
 - title: Fight Club
   year: 1999
   watched_date: ''
-  rating: 4.5
+  rating: 5.0
   liked: true
   rewatch: false
   url: https://boxd.it/2a9q
@@ -8038,7 +8220,7 @@
 - title: Elvis
   year: 2022
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/mK4w
@@ -8101,7 +8283,7 @@
 - title: Dune
   year: 1984
   watched_date: ''
-  rating: 2.0
+  rating: 3.0
   liked: false
   rewatch: false
   url: https://boxd.it/29tY
@@ -8140,6 +8322,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/v2h0
+- title: 'Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb'
+  year: 1964
+  watched_date: ''
+  rating: 5.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/29eY
 - title: Dr. No
   year: 1962
   watched_date: ''
@@ -8178,7 +8367,7 @@
 - title: Don't Worry, He Won't Get Far on Foot
   year: 2018
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/fLeo
@@ -8220,7 +8409,7 @@
 - title: Django Unchained
   year: 2012
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/2cCk
@@ -8332,8 +8521,8 @@
 - title: Death Proof
   year: 2007
   watched_date: ''
-  rating:
-  liked: false
+  rating: 3.5
+  liked: true
   rewatch: false
   url: https://boxd.it/27GG
 - title: Deadpool 2
@@ -8490,6 +8679,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/13rq
+- title: Contact
+  year: 1997
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/29OM
 - title: Constantine
   year: 2005
   watched_date: ''
@@ -8535,7 +8731,7 @@
 - title: Coco
   year: 2017
   watched_date: ''
-  rating:
+  rating: 4.5
   liked: true
   rewatch: false
   url: https://boxd.it/bYJQ
@@ -8696,7 +8892,7 @@
 - title: Cast Away
   year: 2000
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/20i8
@@ -8752,7 +8948,7 @@
 - title: Cars
   year: 2006
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/29ho
@@ -9493,6 +9689,27 @@
   liked: true
   rewatch: false
   url: https://boxd.it/1XVG
+- title: Back to the Future Part III
+  year: 1990
+  watched_date: ''
+  rating: 4.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2aTS
+- title: Back to the Future Part II
+  year: 1989
+  watched_date: ''
+  rating: 4.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2aYI
+- title: Back to the Future
+  year: 1985
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2b8e
 - title: Baby Driver
   year: 2017
   watched_date: ''
@@ -9920,6 +10137,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/aXgc
+- title: A Single Man
+  year: 2009
+  watched_date: ''
+  rating: 4.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/1dx4
 - title: A Serious Man
   year: 2009
   watched_date: ''
@@ -10032,6 +10256,13 @@
   liked: true
   rewatch: false
   url: https://boxd.it/bkQW
+- title: A Clockwork Orange
+  year: 1971
+  watched_date: ''
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2aVE
 - title: A Beautiful Mind
   year: 2001
   watched_date: ''
@@ -10116,6 +10347,13 @@
   liked: false
   rewatch: false
   url: https://boxd.it/1OE2
+- title: '2001: A Space Odyssey'
+  year: 1968
+  watched_date: ''
+  rating: 5.0
+  liked: true
+  rewatch: false
+  url: https://boxd.it/2bf0
 - title: 2 Fast 2 Furious
   year: 2003
   watched_date: ''
@@ -10147,7 +10385,7 @@
 - title: 127 Hours
   year: 2010
   watched_date: ''
-  rating:
+  rating: 4.0
   liked: true
   rewatch: false
   url: https://boxd.it/SLa
