@@ -103,13 +103,13 @@ A diary of what I've watched, pulled automatically from [Letterboxd](https://let
   {% for movie in movies %}
   {% assign meta_key = movie.title | append: "|" | append: movie.year %}
   {% assign meta = site.data.movie_metadata[meta_key] %}
-  <li class="movie-row" data-date="{{ movie.watched_date }}" data-rating="{{ movie.rating }}" data-director="{{ meta.director }}">
+  <li class="movie-row" data-date="{{ movie.watched_date }}" data-rating="{{ movie.rating }}" data-director="{% if meta.directors %}{{ meta.directors | join: '|' }}{% else %}{{ meta.director }}{% endif %}">
     <div class="movie-main">
       <a class="movie-title" href="{{ movie.url }}">{{ movie.title }}</a>
       <span class="movie-year">({{ movie.year }})</span>
       {% if movie.liked %}<span class="movie-liked" title="Liked">&hearts;</span>{% endif %}
       {% if movie.rewatch %}<span class="movie-rewatch" title="Rewatch">&#8635;</span>{% endif %}
-      {% if meta.director %}<span class="movie-director">{{ meta.director }}</span>{% endif %}
+      {% if meta.directors and meta.directors.size > 0 %}<span class="movie-director">{{ meta.directors | join: ", " }}</span>{% elsif meta.director %}<span class="movie-director">{{ meta.director }}</span>{% endif %}
     </div>
     <div class="movie-meta">
       {% if movie.rating %}

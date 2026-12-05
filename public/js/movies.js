@@ -34,7 +34,8 @@
   function applyFilter() {
     var director = directorSelect ? directorSelect.value : "";
     rows().forEach(function (row) {
-      var show = !director || row.dataset.director === director;
+      // data-director holds every director of the film, separated by "|".
+      var show = !director || (row.dataset.director || "").split("|").indexOf(director) !== -1;
       row.style.display = show ? "" : "none";
     });
   }

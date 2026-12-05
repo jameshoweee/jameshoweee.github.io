@@ -67,6 +67,28 @@ def tmdb_get(path, params)
   JSON.parse(response.body)
 end
 
+# Title comparison ignoring case, accents and punctuation ("Se7en" stays
+# distinct, but "Amélie"/"Amelie" and "Romeo + Juliet"/"Romeo+Juliet" match).
+def norm_title(t)
+  t.to_s.unicode_normalize(:nfkd).gsub(/\p{Mn}/, "").downcase.gsub("&", "and").gsub(/[^a-z0-9]/, "")
+end
+
+def exact_title?(r, title)
+  [r["title"], r["original_title"]].any? { |t| norm_title(t) == norm_title(title) }
+end
+
+def release_year(r)
+  r["release_date"].to_s[0, 4].to_i
+end
+
+# Prefer, in order: exact title, release year matching Letterboxd's, then the
+# most-voted film (the well-known one over an obscure namesake).
+def best_match(results, title, year)
+  results.max_by do |r|
+    [exact_title?(r, title) ? 1 : 0, release_year(r) == year.to_i ? 1 : 0, r["vote_count"].to_i]
+  end
+end
+
 movies = YAML.load_file(MOVIES_PATH) || []
 favorites = File.exist?(FAVORITES_PATH) ? (YAML.load_file(FAVORITES_PATH) || []) : []
 metadata = File.exist?(METADATA_PATH) ? (YAML.load_file(METADATA_PATH) || {}) : {}
@@ -79,27 +101,47 @@ films = (diary_films + favorite_films).uniq
 # re-fetching those for already-cached films costs nothing extra since they
 # come from the same /movie/{id} and /credits responses already being made
 # for genres/poster/director.
-new_films = films.reject { |title, year| metadata["#{title}|#{year}"]&.key?("director_gender") }
+# Entries cached before "tmdb_id" was stored were matched by the old rule
+# (first search result from the right year, whatever its title), which picked
+# e.g. "Class Enemy" for "Enemy" (2013). Re-look those up once with the rule
+# in best_match below.
+new_films = films.reject { |title, year| metadata["#{title}|#{year}"]&.key?("tmdb_id") }
 
 puts "#{films.size} unique films, #{new_films.size} not yet cached"
 
 new_films.each do |title, year|
   key = "#{title}|#{year}"
   details = tmdb_get("/search/movie", { query: title, year: year })
-  next unless details && details["results"] && !details["results"].empty?
+  results = (details && details["results"]) || []
+  match = best_match(results, title, year)
+  # No exact title among that year's results (TMDB and Letterboxd sometimes
+  # disagree on the year by one): search without the year and accept an exact
+  # title within a year either side.
+  unless match && exact_title?(match, title)
+    wider = (tmdb_get("/search/movie", { query: title }) || {})["results"] || []
+    near = wider.select { |r| exact_title?(r, title) && (release_year(r) - year.to_i).abs <= 1 }
+    match = best_match(near, title, year) || match
+  end
+  next unless match
 
-  match = details["results"].find { |r| r["release_date"].to_s.start_with?(year.to_s) } || details["results"].first
   full = tmdb_get("/movie/#{match['id']}", {})
   credits = tmdb_get("/movie/#{match['id']}/credits", {})
-  director = credits && credits["crew"] && credits["crew"].find { |c| c["job"] == "Director" }
+  # Every credited director, not just the first: co-directed films (the Coens,
+  # the Wachowskis, Dayton/Faris) count for each of them.
+  director_crew = ((credits && credits["crew"]) || []).select { |c| c["job"] == "Director" }.uniq { |c| c["id"] }
+  director = director_crew.first
 
   metadata[key] = {
+    "tmdb_id" => match["id"],
+    "tmdb_title" => match["title"],
     "genres" => full && full["genres"] ? full["genres"].map { |g| g["name"] } : [],
     "director" => director && director["name"],
     # TMDB's credits response already tags each crew member with a gender
     # code (0 unspecified, 1 female, 2 male, 3 non-binary) - free from the
     # same call, no extra request needed to build a "top women directors" list.
     "director_gender" => director && director["gender"],
+    "directors" => director_crew.map { |c| c["name"] },
+    "director_genders" => director_crew.map { |c| c["gender"] },
     "poster" => full && full["poster_path"] ? "#{POSTER_BASE}#{full['poster_path']}" : nil,
     "runtime" => full && full["runtime"],
     "countries" => full && full["production_countries"] ? full["production_countries"].map { |c| c["name"] } : [],
@@ -125,9 +167,11 @@ films.each do |title, year|
   next unless data
 
   (data["genres"] || []).each { |g| genre_counts[g] += 1 }
-  if data["director"]
-    director_counts[data["director"]] += 1
-    director_genders[data["director"]] = data["director_gender"]
+  names = data["directors"] || [data["director"]].compact
+  genders = data["director_genders"] || [data["director_gender"]]
+  names.each_with_index do |name, i|
+    director_counts[name] += 1
+    director_genders[name] = genders[i]
   end
   (data["countries"] || []).each { |c| country_counts[c] += 1 }
 end
@@ -140,7 +184,8 @@ women_director_counts = director_counts.select { |name, _| director_genders[name
 # sums over the diary rows in movies.yml, not the deduped `films` list.
 total_minutes = diary_films.sum { |title, year| metadata["#{title}|#{year}"]&.fetch("runtime", nil) || 0 }
 
-top = ->(counts, n) { counts.sort_by { |_, c| -c }.first(n).map { |name, count| { "name" => name, "count" => count } } }
+# Ties sort by name, so equal counts keep a stable order between runs.
+top = ->(counts, n) { counts.sort_by { |name, c| [-c, name] }.first(n).map { |name, count| { "name" => name, "count" => count } } }
 # Liquid has no built-in thousands-separator filter, so format for display here.
 with_commas = ->(n) { n.to_s.reverse.gsub(/(\d{3})(?=\d)/, '\1,').reverse }
 
