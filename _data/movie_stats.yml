@@ -1,25 +1,25 @@
 ---
 film_count: '1,487'
-hours_watched: '2,821'
-director_count: '692'
-country_count: '61'
+hours_watched: '2,843'
+director_count: '741'
+country_count: '55'
 top_genres:
 - name: Drama
-  count: 645
+  count: 637
 - name: Action
-  count: 468
+  count: 466
 - name: Comedy
-  count: 448
+  count: 445
 - name: Thriller
   count: 376
 - name: Adventure
-  count: 361
+  count: 358
 - name: Science Fiction
-  count: 286
+  count: 288
 - name: Crime
-  count: 269
+  count: 271
 - name: Romance
-  count: 163
+  count: 164
 top_directors:
 - name: Woody Allen
   count: 44
@@ -29,23 +29,23 @@ top_directors:
   count: 20
 - name: Martin Scorsese
   count: 16
+- name: Joel Coen
+  count: 14
 - name: Steven Soderbergh
   count: 14
 - name: Wes Anderson
   count: 14
-- name: Joel Coen
-  count: 13
 - name: Christopher Nolan
   count: 12
 top_women_directors:
 - name: Lana Wachowski
   count: 6
+- name: Lilly Wachowski
+  count: 5
 - name: Sofia Coppola
   count: 5
 - name: Kathryn Bigelow
   count: 4
-- name: Valerie Faris
-  count: 3
 all_directors:
 - Aaron Horvath
 - Aaron Nee
@@ -53,6 +53,7 @@ all_directors:
 - Aaron Sorkin
 - Abdellatif Kechiche
 - Adam McKay
+- Adam Nee
 - Adam Wingard
 - Adele Lim
 - Adil El Arbi
@@ -60,6 +61,7 @@ all_directors:
 - Akiva Schaffer
 - Alan Taylor
 - Albert Brooks
+- Albert Hughes
 - Alejandro Amenábar
 - Alejandro G. Iñárritu
 - Alex Cox
@@ -69,7 +71,6 @@ all_directors:
 - Alex Huston Fischer
 - Alex Proyas
 - Alexander Payne
-- Alexander Shuryepov
 - Alfonso Cuarón
 - Alfred Hitchcock
 - Ali Abbasi
@@ -79,11 +80,13 @@ all_directors:
 - Allen Hughes
 - Alma Har'el
 - Amanda McBaine
+- Amber Rose McNeill
 - Amy J. Berg
 - Andrew Adamson
 - Andrew Ahn
 - Andrew Callaghan
 - Andrew Davis
+- Andrew DeYoung
 - Andrew Dominik
 - Andrew Haigh
 - Andrew Stanton
@@ -91,12 +94,14 @@ all_directors:
 - Andy Serkis
 - Aneesh Chaganty
 - Ang Lee
+- Anna Boden
 - Anna Rose Holmer
+- Anthony Russo
 - Antoine Fuqua
+- Anton Siomin
 - Ari Aster
 - Ariel Schulman
 - Armando Iannucci
-- Arthur Bourbon
 - Arthur Bradford
 - Arturo Perez Jr.
 - Asif Kapadia
@@ -109,7 +114,6 @@ all_directors:
 - Bart Layton
 - Baz Luhrmann
 - Ben Affleck
-- Ben Hutchison
 - Ben McKenzie
 - Ben Stiller
 - Ben Taylor
@@ -120,6 +124,7 @@ all_directors:
 - Bernardo Britto
 - Betsy West
 - Bibo Bergeron
+- Bilall Fallah
 - Bill Condon
 - Bill Forsyth
 - Bill Pohlad
@@ -136,7 +141,6 @@ all_directors:
 - Bradley Cooper
 - Brady Corbet
 - Brandon Trost
-- Breck Eisner
 - Brett Haley
 - Brett Ratner
 - Brian De Palma
@@ -145,6 +149,7 @@ all_directors:
 - Bruce Robinson
 - Bryan Fogel
 - Bryan Singer
+- Bryan Woods
 - Cal McMau
 - Cameron Cairnes
 - Cameron Crowe
@@ -167,31 +172,36 @@ all_directors:
 - Chris Sanders
 - Chris Wedge
 - Chris Weitz
+- Chris Williams
 - Christopher McQuarrie
+- Christopher Miller
 - Christopher Nolan
 - Claire Denis
 - Clint Eastwood
 - Colin Butfield
+- Colin Cairnes
 - Colin Trevorrow
+- Conrad Vernon
 - Coralie Fargeat
 - Cord Jefferson
 - Craig Gillespie
 - Curtis Hanson
 - Céline Sciamma
 - D.J. Caruso
+- DK Welchman
 - Damien Chazelle
 - Dan Berk
 - Dan Gilroy
 - Dan Scanlon
 - Dan Trachtenberg
+- Daniel Bandeira
 - Daniel Espinosa
 - Daniel Goldhaber
 - Daniel Kwan
+- Daniel Roher
 - Daniel Scheinert
 - Danny Boyle
-- Danny LeGare
 - Danny Philippou
-- Daphne Zuniga
 - Darius Marder
 - Darren Aronofsky
 - Darren Lynn Bousman
@@ -199,7 +209,6 @@ all_directors:
 - David Ayer
 - David Cronenberg
 - David Dobkin
-- David Doucette
 - David F. Sandberg
 - David Farrier
 - David Fincher
@@ -214,6 +223,7 @@ all_directors:
 - David Mackenzie
 - David O. Russell
 - David Robert Mitchell
+- David Siegel
 - David Silverman
 - David Slade
 - David Twohy
@@ -235,8 +245,12 @@ all_directors:
 - Destin Daniel Cretton
 - Dev Patel
 - Dexter Fletcher
+- Diana Ogneva
+- Dmitry Fedorov
+- Dmitry Kiselyov
 - Dominic Cooke
 - Don Hall
+- Don Paul
 - Donald Petrie
 - Doug Liman
 - Dougal Wilson
@@ -244,12 +258,15 @@ all_directors:
 - Drew Goddard
 - Drew Hancock
 - Duncan Jones
+- Dylan Reeve
 - Edgar Wright
-- Eduardo Zuno Valladolid
 - Edward Berger
 - Edward Zwick
+- Eleanor Wilson
 - Eliza Hittman
 - Elizabeth Banks
+- Elizabeth Chai Vasarhelyi
+- Ellen Kuras
 - Emerald Fennell
 - Emma Seligman
 - Eric Darnell
@@ -258,6 +275,7 @@ all_directors:
 - Ethan Coen
 - Eva Victor
 - Evan Goldberg
+- Evan Johnson
 - Evgeniy Abyzov
 - F. Gary Gray
 - Fede Álvarez
@@ -271,12 +289,14 @@ all_directors:
 - Frank Pavich
 - Gabriela Cowperthwaite
 - Gabriele Muccino
+- Galen Johnson
 - Gareth Edwards
 - Garth Davis
 - Gary Ross
 - Gary Winick
 - Gavin Hood
 - Gavin O'Connor
+- Gene Kelly
 - Gene Stupnitsky
 - George Clooney
 - George Lucas
@@ -288,6 +308,7 @@ all_directors:
 - Giuseppe Tornatore
 - Glenn Ficarra
 - Gore Verbinski
+- Greg Kwedar
 - Greg Mottola
 - Greg Tiernan
 - Gregg Araki
@@ -300,6 +321,7 @@ all_directors:
 - Halina Reijn
 - Harald Zwart
 - Hayao Miyazaki
+- Henry Joost
 - Hikari
 - Howard Deutch
 - Hugh Welchman
@@ -332,7 +354,6 @@ all_directors:
 - Jared Hess
 - Jason Orley
 - Jason Reitman
-- Jason S.
 - Jason Woliner
 - Jaume Collet-Serra
 - Jay Roach
@@ -347,6 +368,7 @@ all_directors:
 - Jeff Tremaine
 - Jeff Wadlow
 - Jeffrey Doe
+- Jemaine Clement
 - Jennifer Peedom
 - Jenny Popplewell
 - Jeremy Saulnier
@@ -356,8 +378,10 @@ all_directors:
 - Jim Jarmusch
 - Jim Rash
 - Jimmy Chin
+- Joachim Rønning
 - Joachim Trier
 - Joanna Hogg
+- Joaquim Dos Santos
 - Joe Carnahan
 - Joe Cornish
 - Joe Johnston
@@ -376,6 +400,7 @@ all_directors:
 - John G. Avildsen
 - John Glen
 - John Hillcoat
+- John Huston
 - John Krasinski
 - John Krokidas
 - John Lasseter
@@ -386,15 +411,19 @@ all_directors:
 - John Moore
 - John Musker
 - John Patton Ford
+- John Requa
 - John Singleton
+- John Stevenson
 - John Wells
 - John Woo
 - Jon Favreau
+- Jon Lucas
 - Jon M. Chu
 - Jon S. Baird
 - Jon Turteltaub
 - Jon Watts
 - Jonah Hill
+- Jonathan Dayton
 - Jonathan Demme
 - Jonathan Glazer
 - Jonathan Goldstein
@@ -405,7 +434,9 @@ all_directors:
 - Jordan Vogt-Roberts
 - Joseph Gordon-Levitt
 - Joseph Kosinski
+- Joseph McGrath
 - Josh Cooley
+- Josh Gordon
 - Josh Margolin
 - Josh Safdie
 - Josh Trank
@@ -415,23 +446,30 @@ all_directors:
 - Judd Apatow
 - Juel Taylor
 - Julia Ducournau
-- Juliano Luccas
+- Juliana Benítez
+- Julie Cohen
 - Julius Onah
+- Justin K. Thompson
 - Justin Kurzel
 - Justin Lin
 - Justin Martin
 - Justine Triet
 - Kane Parsons
 - Kathryn Bigelow
+- Keith Scholey
+- Kelly Asbury
 - Kelly Fremon Craig
 - Kelly Marcel
 - Kelly Reichardt
 - Kemp Powers
+- Ken Hughes
 - Ken Loach
 - Kenneth Branagh
 - Kenneth Lonergan
 - Kevin Greutert
+- Kim Tae-hwan
 - Kirk Jones
+- Kitty Green
 - Kogonada
 - Kristoffer Borgli
 - Kyle Balda
@@ -452,19 +490,18 @@ all_directors:
 - Lena Dunham
 - Lenny Abrahamson
 - Lewis Gilbert
+- Lilly Wachowski
 - Lisa Cholodenko
 - Lisa Joy
 - Lone Scherfig
+- Lorcan Finnegan
 - Lorene Scafaria
 - Louis Leterrier
 - Luc Besson
 - Luca Guadagnino
-- Lucky Kuswandi
 - Lulu Wang
 - Lynne Ramsay
 - M. Night Shyamalan
-- Madeleine Leroyer
-- Malcolm Guy
 - Marc Forster
 - Marc Webb
 - Marielle Heller
@@ -485,8 +522,8 @@ all_directors:
 - Matt Ross
 - Matt Shakman
 - Matt Spicer
+- Matthew Amos
 - Matthew Vaughn
-- Matthew Wade
 - Matthew Warchus
 - Max Barbakow
 - McG
@@ -500,9 +537,12 @@ all_directors:
 - Michael Cuesta
 - Michael Curtiz
 - Michael Dougherty
+- Michael Jelenic
 - Michael Mann
 - Michael Patrick King
+- Michael Philippou
 - Michael Sarnoski
+- Michael Schwartz
 - Michael Showalter
 - Michael Spierig
 - Michaël R. Roskam
@@ -521,6 +561,7 @@ all_directors:
 - Morgan Neville
 - Morten Tyldum
 - Nancy Meyers
+- Nat Faxon
 - Natalie Erika James
 - Nathan Fielder
 - Neil Burger
@@ -528,13 +569,15 @@ all_directors:
 - Neill Blomkamp
 - Nia DaCosta
 - Nicholas D'Agostino
+- Nicholas D. Johnson
 - Nicholas Stoller
 - Nick Cassavetes
+- Nick Lieberman
+- Nick Park
 - Nicolas Winding Refn
 - Nicole Holofcener
 - Nikolaj Arcel
 - Nima Nourizadeh
-- Ning Haiqiang
 - Noah Baumbach
 - Nora Ephron
 - Nora Fingscheidt
@@ -545,11 +588,9 @@ all_directors:
 - Olivia Wilde
 - Olivier Assayas
 - Olivier Megaton
-- Omar Parker
 - Osgood Perkins
 - Otto Bathurst
 - Pablo Larraín
-- Paloma Castro
 - Paolo Sorrentino
 - Park Chan-wook
 - Parker Finn
@@ -571,7 +612,9 @@ all_directors:
 - Peter Farrelly
 - Peter Jackson
 - Peter R. Hunt
+- Peter Ramsey
 - Peter Segal
+- Peter Spierig
 - Peter Weir
 - Peyton Reed
 - Phil Lord
@@ -589,14 +632,14 @@ all_directors:
 - Reinaldo Marcus Green
 - Renny Harlin
 - Rian Johnson
-- Ribal Chedid
 - Ric Roman Waugh
+- Richard Ayoade
+- Richard Beymer
 - Richard Curtis
 - Richard Donner
 - Richard Kelly
 - Richard Linklater
 - Richard Marquand
-- Rick Jacobson
 - Ridley Scott
 - Riley Stearns
 - Roar Uthaug
@@ -609,15 +652,17 @@ all_directors:
 - Robert Eggers
 - Robert Iscove
 - Robert Luketic
+- Robert Olsen
 - Robert Parrish
 - Robert Rodriguez
 - Robert Schwentke
 - Robert Zemeckis
+- Rodney Rothman
 - Roger Melvin
 - Roger Spottiswoode
-- Rok Biček
 - Roland Emmerich
 - Roman Polanski
+- Ron Clements
 - Ron Howard
 - Rose Glass
 - Ruben Fleischer
@@ -626,16 +671,19 @@ all_directors:
 - Rupert Wyatt
 - Ryan Coogler
 - Ryan Fleck
+- Saela Davis
 - Sam Esmail
 - Sam Fell
 - Sam Liu
 - Sam Mendes
 - Sam Raimi
+- Samantha Jayne
 - Sara Dosa
 - Sarah Polley
 - Scott Beck
 - Scott Cooper
 - Scott Derrickson
+- Scott McGehee
 - Scott Moore
 - Scott Stewart
 - Sean Anders
@@ -670,9 +718,11 @@ all_directors:
 - Stephen Norrington
 - Stephen Sommers
 - Steve Box
+- Steve Jamison
 - Steve McQueen
 - Steve Pink
 - Steven Caple Jr.
+- Steven Knight
 - Steven Quale
 - Steven S. DeKnight
 - Steven Soderbergh
@@ -689,7 +739,6 @@ all_directors:
 - Terry Jones
 - Thea Sharrock
 - Theodore Melfi
-- Thomas C. Grane
 - Thomas Vinterberg
 - Ti West
 - Tim Burton
@@ -698,6 +747,7 @@ all_directors:
 - Tim Wardle
 - Timur Bekmambetov
 - Tina Satter
+- Toby Nowlan
 - Todd Field
 - Todd Haynes
 - Todd Phillips
@@ -706,21 +756,21 @@ all_directors:
 - Tom Gormican
 - Tom Hooper
 - Tom McCarthy
+- Tom McGrath
+- Tom Tykwer
 - Tomas Alfredson
 - Tony Gilroy
 - Tony Scott
 - Travis Knight
 - Trey Parker
-- Tuchí Ortiz
+- Tyler Gillett
 - Tyler Nilson
+- Val Guest
 - Valerie Faris
 - Vicky Jenson
 - Victoria Mahoney
 - Vince Gilligan
-- Vincent Coen
-- Vladimir Rozin
 - Wally Pfister
-- Wayne Capps
 - Wes Anderson
 - Wes Ball
 - Will Gluck
@@ -733,7 +783,6 @@ all_directors:
 - Xavier Dolan
 - Yann Demange
 - Yorgos Lanthimos
-- Yukiyasu Shimada
 - Zach Braff
 - Zach Cregger
 - Zack Snyder
