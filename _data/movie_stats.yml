@@ -1,11 +1,11 @@
 ---
 film_count: '1,487'
-hours_watched: '2,835'
-director_count: '725'
+hours_watched: '2,832'
+director_count: '722'
 country_count: '53'
 top_genres:
 - name: Drama
-  count: 636
+  count: 634
 - name: Action
   count: 465
 - name: Comedy
@@ -455,7 +455,6 @@ all_directors:
 - Kenneth Branagh
 - Kenneth Lonergan
 - Kevin Greutert
-- Kim Tae-hwan
 - Kirk Jones
 - Kitty Green
 - Kogonada
@@ -693,7 +692,6 @@ all_directors:
 - Spike Lee
 - Stanley Donen
 - Stanley Kubrick
-- Stefan Molina
 - Stefano Sollima
 - Stephen Chbosky
 - Stephen Daldry
@@ -771,4 +769,3 @@ all_directors:
 - Zach Cregger
 - Zack Snyder
 - Zhang Yimou
-- Ása Hjörleifsdóttir
