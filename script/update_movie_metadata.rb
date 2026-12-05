@@ -83,10 +83,47 @@ end
 
 # Prefer, in order: exact title, release year matching Letterboxd's, then the
 # most-voted film (the well-known one over an obscure namesake).
+def votes(r)
+  r["vote_count"].to_i
+end
+
+# Best exact-title match. Letterboxd and TMDB can disagree on the year by one
+# (Enemy is 2013 on Letterboxd, 2014 on TMDB), so a film a year either side
+# wins over the same-year one when that one is obscure (< 50 votes) and the
+# other has 10x the votes. A real same-year film keeps priority: Whiplash
+# (2013, the short) stays distinct from Whiplash (2014).
 def best_match(results, title, year)
-  results.max_by do |r|
-    [exact_title?(r, title) ? 1 : 0, release_year(r) == year.to_i ? 1 : 0, r["vote_count"].to_i]
+  exact = results.select { |r| exact_title?(r, title) }.uniq { |r| r["id"] }
+  same = exact.select { |r| release_year(r) == year.to_i }.max_by { |r| votes(r) }
+  near = exact.select { |r| (release_year(r) - year.to_i).abs <= 1 }.max_by { |r| votes(r) }
+  return near if same && near && near != same && votes(same) < 50 && votes(near) >= 10 * [votes(same), 1].max
+  same || near
+end
+
+# Close-but-not-exact titles accepted only when clearly the same film:
+# "Glass Onion" -> "Glass Onion: A Knives Out Mystery" (same year, TMDB title
+# extends Letterboxd's), "School of Rock" -> "The School of Rock", or one or
+# two characters different ("Ready or Not 2: Here I Come"). Anything looser
+# (e.g. "Normal People" -> an unrelated film) is left unmatched.
+def edit_distance(a, b)
+  prev = (0..b.size).to_a
+  a.each_char.with_index(1) do |ca, i|
+    cur = [i]
+    b.each_char.with_index(1) { |cb, j| cur << [prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca == cb ? 0 : 1)].min }
+    prev = cur
   end
+  prev.last
+end
+
+def close_match(results, title, year)
+  q = norm_title(title)
+  ok = results.select do |r|
+    t = norm_title(r["title"])
+    dy = (release_year(r) - year.to_i).abs
+    (dy == 0 && q.size >= 4 && t.start_with?(q)) || (dy <= 1 && t == "the#{q}") ||
+      (dy <= 1 && q.size >= 8 && edit_distance(t, q) <= 2)
+  end
+  ok.max_by { |r| votes(r) }
 end
 
 movies = YAML.load_file(MOVIES_PATH) || []
@@ -105,24 +142,44 @@ films = (diary_films + favorite_films).uniq
 # (first search result from the right year, whatever its title), which picked
 # e.g. "Class Enemy" for "Enemy" (2013). Re-look those up once with the rule
 # in best_match below.
-new_films = films.reject { |title, year| metadata["#{title}|#{year}"]&.key?("tmdb_id") }
+# MATCH_VERSION bumps whenever the matching rules change, so every film is
+# re-checked once under the new rules (and only once).
+MATCH_VERSION = 2
+new_films = films.reject { |title, year| metadata["#{title}|#{year}"]&.fetch("match_version", nil) == MATCH_VERSION }
 
 puts "#{films.size} unique films, #{new_films.size} not yet cached"
 
 new_films.each do |title, year|
   key = "#{title}|#{year}"
-  details = tmdb_get("/search/movie", { query: title, year: year })
-  results = (details && details["results"]) || []
+  by_year = tmdb_get("/search/movie", { query: title, year: year })
+  wider = tmdb_get("/search/movie", { query: title })
+  next unless by_year && wider # TMDB error: keep the cached entry, retry next run
+  results = (by_year["results"] || []) + (wider["results"] || [])
   match = best_match(results, title, year)
-  # No exact title among that year's results (TMDB and Letterboxd sometimes
-  # disagree on the year by one): search without the year and accept an exact
-  # title within a year either side.
-  unless match && exact_title?(match, title)
-    wider = (tmdb_get("/search/movie", { query: title }) || {})["results"] || []
-    near = wider.select { |r| exact_title?(r, title) && (release_year(r) - year.to_i).abs <= 1 }
-    match = best_match(near, title, year) || match
+
+  unless match
+    # Letterboxd also lists some TV series (Chernobyl, Loki, Normal People).
+    # The film search finds only lookalikes for those, so check TV first and
+    # record the show without director/genre data, keeping it out of the stats.
+    tv = tmdb_get("/search/tv", { query: title, first_air_date_year: year })
+    next unless tv
+    show = (tv["results"] || []).find { |r| [r["name"], r["original_name"]].any? { |n| norm_title(n) == norm_title(title) } }
+    if show
+      metadata[key] = { "match_version" => MATCH_VERSION, "tv" => true, "tmdb_tv_id" => show["id"], "tmdb_title" => show["name"],
+                        "genres" => [], "directors" => [], "director_genders" => [], "countries" => [] }
+      print "t"
+      sleep 0.25
+      next
+    end
+    match = close_match(results, title, year)
   end
-  next unless match
+
+  unless match
+    metadata[key] = { "match_version" => MATCH_VERSION, "unmatched" => true }
+    print "?"
+    sleep 0.25
+    next
+  end
 
   full = tmdb_get("/movie/#{match['id']}", {})
   credits = tmdb_get("/movie/#{match['id']}/credits", {})
@@ -131,7 +188,10 @@ new_films.each do |title, year|
   director_crew = ((credits && credits["crew"]) || []).select { |c| c["job"] == "Director" }.uniq { |c| c["id"] }
   director = director_crew.first
 
+  next unless full && credits # TMDB error: keep the cached entry, retry next run
+
   metadata[key] = {
+    "match_version" => MATCH_VERSION,
     "tmdb_id" => match["id"],
     "tmdb_title" => match["title"],
     "genres" => full && full["genres"] ? full["genres"].map { |g| g["name"] } : [],
