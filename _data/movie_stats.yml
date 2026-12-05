@@ -1,25 +1,25 @@
 ---
-film_count: '1,453'
-hours_watched: '2,753'
-director_count: '686'
+film_count: '1,487'
+hours_watched: '2,821'
+director_count: '692'
 country_count: '61'
 top_genres:
 - name: Drama
-  count: 624
+  count: 645
 - name: Action
   count: 468
 - name: Comedy
-  count: 439
+  count: 448
 - name: Thriller
-  count: 364
+  count: 376
 - name: Adventure
-  count: 355
+  count: 361
 - name: Science Fiction
-  count: 278
+  count: 286
 - name: Crime
-  count: 259
+  count: 269
 - name: Romance
-  count: 159
+  count: 163
 top_directors:
 - name: Woody Allen
   count: 44
@@ -60,6 +60,7 @@ all_directors:
 - Akiva Schaffer
 - Alan Taylor
 - Albert Brooks
+- Alejandro Amenábar
 - Alejandro G. Iñárritu
 - Alex Cox
 - Alex De Rakoff
@@ -103,6 +104,7 @@ all_directors:
 - Ava DuVernay
 - Banksy
 - Barry Jenkins
+- Barry Levinson
 - Barry Sonnenfeld
 - Bart Layton
 - Baz Luhrmann
@@ -140,6 +142,7 @@ all_directors:
 - Brian De Palma
 - Brian Fee
 - Brian Helgeland
+- Bruce Robinson
 - Bryan Fogel
 - Bryan Singer
 - Cal McMau
@@ -263,6 +266,7 @@ all_directors:
 - Florian Zeller
 - Francis Ford Coppola
 - Francis Lawrence
+- Frank Darabont
 - Frank Miller
 - Frank Pavich
 - Gabriela Cowperthwaite
@@ -391,6 +395,7 @@ all_directors:
 - Jon Turteltaub
 - Jon Watts
 - Jonah Hill
+- Jonathan Demme
 - Jonathan Glazer
 - Jonathan Goldstein
 - Jonathan Levine
@@ -595,6 +600,7 @@ all_directors:
 - Ridley Scott
 - Riley Stearns
 - Roar Uthaug
+- Rob Bowman
 - Rob Cohen
 - Rob Letterman
 - Rob Marshall
