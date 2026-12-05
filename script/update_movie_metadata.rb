@@ -144,7 +144,7 @@ films = (diary_films + favorite_films).uniq
 # in best_match below.
 # MATCH_VERSION bumps whenever the matching rules change, so every film is
 # re-checked once under the new rules (and only once).
-MATCH_VERSION = 2
+MATCH_VERSION = 3
 new_films = films.reject { |title, year| metadata["#{title}|#{year}"]&.fetch("match_version", nil) == MATCH_VERSION }
 
 puts "#{films.size} unique films, #{new_films.size} not yet cached"
@@ -157,22 +157,24 @@ new_films.each do |title, year|
   results = (by_year["results"] || []) + (wider["results"] || [])
   match = best_match(results, title, year)
 
-  unless match
-    # Letterboxd also lists some TV series (Chernobyl, Loki, Normal People).
-    # The film search finds only lookalikes for those, so check TV first and
-    # record the show without director/genre data, keeping it out of the stats.
+  # Letterboxd also lists some TV series (Chernobyl, Loki, The Last Dance).
+  # The film search finds only lookalikes for those, so when there is no film
+  # match, or only an obscure one (< 50 votes), check TV: a same-titled show
+  # wins if it is the better-known title. Shows are recorded without
+  # director/genre data, keeping them out of the stats.
+  if match.nil? || votes(match) < 50
     tv = tmdb_get("/search/tv", { query: title, first_air_date_year: year })
     next unless tv
-    show = (tv["results"] || []).find { |r| [r["name"], r["original_name"]].any? { |n| norm_title(n) == norm_title(title) } }
-    if show
+    show = (tv["results"] || []).select { |r| [r["name"], r["original_name"]].any? { |n| norm_title(n) == norm_title(title) } }.max_by { |r| votes(r) }
+    if show && (match.nil? || votes(show) >= 10 * [votes(match), 1].max)
       metadata[key] = { "match_version" => MATCH_VERSION, "tv" => true, "tmdb_tv_id" => show["id"], "tmdb_title" => show["name"],
                         "genres" => [], "directors" => [], "director_genders" => [], "countries" => [] }
       print "t"
       sleep 0.25
       next
     end
-    match = close_match(results, title, year)
   end
+  match ||= close_match(results, title, year)
 
   unless match
     metadata[key] = { "match_version" => MATCH_VERSION, "unmatched" => true }
