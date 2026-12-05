@@ -1,23 +1,23 @@
 ---
 film_count: '1,487'
-hours_watched: '2,843'
-director_count: '741'
-country_count: '55'
+hours_watched: '2,835'
+director_count: '725'
+country_count: '53'
 top_genres:
 - name: Drama
-  count: 637
+  count: 636
 - name: Action
-  count: 466
+  count: 465
 - name: Comedy
-  count: 445
+  count: 443
 - name: Thriller
-  count: 376
+  count: 377
 - name: Adventure
   count: 358
 - name: Science Fiction
-  count: 288
+  count: 286
 - name: Crime
-  count: 271
+  count: 272
 - name: Romance
   count: 164
 top_directors:
@@ -29,9 +29,9 @@ top_directors:
   count: 20
 - name: Martin Scorsese
   count: 16
-- name: Joel Coen
-  count: 14
 - name: Steven Soderbergh
+  count: 15
+- name: Joel Coen
   count: 14
 - name: Wes Anderson
   count: 14
@@ -80,7 +80,6 @@ all_directors:
 - Allen Hughes
 - Alma Har'el
 - Amanda McBaine
-- Amber Rose McNeill
 - Amy J. Berg
 - Andrew Adamson
 - Andrew Ahn
@@ -98,14 +97,12 @@ all_directors:
 - Anna Rose Holmer
 - Anthony Russo
 - Antoine Fuqua
-- Anton Siomin
 - Ari Aster
 - Ariel Schulman
 - Armando Iannucci
 - Arthur Bradford
 - Arturo Perez Jr.
 - Asif Kapadia
-- Audrey Collins
 - Ava DuVernay
 - Banksy
 - Barry Jenkins
@@ -134,7 +131,6 @@ all_directors:
 - Bobby Farrelly
 - Bong Joon Ho
 - Boots Riley
-- Brad Baruh
 - Brad Bird
 - Brad Furman
 - Brad Peyton
@@ -185,6 +181,7 @@ all_directors:
 - Coralie Fargeat
 - Cord Jefferson
 - Craig Gillespie
+- Curry Barker
 - Curtis Hanson
 - Céline Sciamma
 - D.J. Caruso
@@ -194,7 +191,6 @@ all_directors:
 - Dan Gilroy
 - Dan Scanlon
 - Dan Trachtenberg
-- Daniel Bandeira
 - Daniel Espinosa
 - Daniel Goldhaber
 - Daniel Kwan
@@ -214,7 +210,6 @@ all_directors:
 - David Fincher
 - David Frankel
 - David Freyne
-- David Gelb
 - David Gordon Green
 - David Koepp
 - David Leitch
@@ -224,7 +219,6 @@ all_directors:
 - David O. Russell
 - David Robert Mitchell
 - David Siegel
-- David Silverman
 - David Slade
 - David Twohy
 - David Yarovesky
@@ -245,9 +239,6 @@ all_directors:
 - Destin Daniel Cretton
 - Dev Patel
 - Dexter Fletcher
-- Diana Ogneva
-- Dmitry Fedorov
-- Dmitry Kiselyov
 - Dominic Cooke
 - Don Hall
 - Don Paul
@@ -276,7 +267,6 @@ all_directors:
 - Eva Victor
 - Evan Goldberg
 - Evan Johnson
-- Evgeniy Abyzov
 - F. Gary Gray
 - Fede Álvarez
 - Felicity Morris
@@ -370,7 +360,6 @@ all_directors:
 - Jeffrey Doe
 - Jemaine Clement
 - Jennifer Peedom
-- Jenny Popplewell
 - Jeremy Saulnier
 - Jesse Armstrong
 - Jesse Eisenberg
@@ -446,7 +435,6 @@ all_directors:
 - Judd Apatow
 - Juel Taylor
 - Julia Ducournau
-- Juliana Benítez
 - Julie Cohen
 - Julius Onah
 - Justin K. Thompson
@@ -479,7 +467,6 @@ all_directors:
 - Lars von Trier
 - Laura McGann
 - Laura Poitras
-- Laurent Bouzereau
 - Lawrence Michael Levine
 - Lee Isaac Chung
 - Lee Tamahori
@@ -568,7 +555,6 @@ all_directors:
 - Neil Jordan
 - Neill Blomkamp
 - Nia DaCosta
-- Nicholas D'Agostino
 - Nicholas D. Johnson
 - Nicholas Stoller
 - Nick Cassavetes
@@ -591,6 +577,7 @@ all_directors:
 - Osgood Perkins
 - Otto Bathurst
 - Pablo Larraín
+- Paco Cabezas
 - Paolo Sorrentino
 - Park Chan-wook
 - Parker Finn
@@ -605,7 +592,6 @@ all_directors:
 - Paul Verhoeven
 - Paul W. S. Anderson
 - Paul Weitz
-- Pedro Sotero
 - Pete Docter
 - Pete Travis
 - Peter Berg
@@ -634,7 +620,6 @@ all_directors:
 - Rian Johnson
 - Ric Roman Waugh
 - Richard Ayoade
-- Richard Beymer
 - Richard Curtis
 - Richard Donner
 - Richard Kelly
@@ -658,7 +643,6 @@ all_directors:
 - Robert Schwentke
 - Robert Zemeckis
 - Rodney Rothman
-- Roger Melvin
 - Roger Spottiswoode
 - Roland Emmerich
 - Roman Polanski
