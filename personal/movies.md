@@ -69,9 +69,9 @@ A diary of what I've watched, pulled automatically from [Letterboxd](https://let
     <blockquote class="praise">
       <p class="praise-text">“{{ q.text }}”</p>
       <footer class="praise-by">
-        <svg class="laurel" aria-hidden="true"><use href="#laurel"/></svg>
+        <svg class="laurel" width="15" height="30" aria-hidden="true"><use href="#laurel"/></svg>
         <span>{{ q.by }}</span>
-        <svg class="laurel laurel-right" aria-hidden="true"><use href="#laurel"/></svg>
+        <svg class="laurel laurel-right" width="15" height="30" aria-hidden="true"><use href="#laurel"/></svg>
       </footer>
     </blockquote>
     {% endfor %}
