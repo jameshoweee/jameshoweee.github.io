@@ -49,15 +49,34 @@ A diary of what I've watched, pulled automatically from [Letterboxd](https://let
 {% assign fq = site.data.favorites_quotes %}
 {% if fq.quotes.size > 0 %}
 <figure class="favorites-praise">
-  {% for q in fq.quotes %}
-  <blockquote>
-    <p>“{{ q.text }}”</p>
-    <cite>{{ q.by }}</cite>
-  </blockquote>
-  {% endfor %}
-  <figcaption>On my Four Favourites, read out on
-    {% if fq.url != "" %}<a href="{{ fq.url }}">{{ fq.show }}, “{{ fq.episode }}” ({{ fq.time }})</a>{% else %}{{ fq.show }}, “{{ fq.episode }}” ({{ fq.time }}){% endif %}
-  </figcaption>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="laurel" viewBox="0 0 20 40">
+      <path d="M15 39 C6 31 3 18 9 2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+      <g fill="currentColor">
+        <ellipse cx="9.2" cy="33" rx="1.9" ry="4.2" transform="rotate(-55 9.2 33)"/>
+        <ellipse cx="5.6" cy="25.5" rx="1.9" ry="4.2" transform="rotate(-35 5.6 25.5)"/>
+        <ellipse cx="4" cy="17.5" rx="1.9" ry="4.2" transform="rotate(-15 4 17.5)"/>
+        <ellipse cx="4.6" cy="9.5" rx="1.8" ry="3.9" transform="rotate(8 4.6 9.5)"/>
+        <ellipse cx="13.6" cy="30" rx="1.7" ry="3.8" transform="rotate(40 13.6 30)"/>
+        <ellipse cx="10.4" cy="21.5" rx="1.7" ry="3.8" transform="rotate(25 10.4 21.5)"/>
+        <ellipse cx="10" cy="12.5" rx="1.6" ry="3.6" transform="rotate(30 10 12.5)"/>
+        <ellipse cx="9.6" cy="2.8" rx="1.5" ry="3" transform="rotate(15 9.6 2.8)"/>
+      </g>
+    </symbol>
+  </svg>
+  <div class="praise-quotes">
+    {% for q in fq.quotes %}
+    <blockquote class="praise">
+      <p class="praise-text">“{{ q.text }}”</p>
+      <footer class="praise-by">
+        <svg class="laurel" aria-hidden="true"><use href="#laurel"/></svg>
+        <span>{{ q.by }}</span>
+        <svg class="laurel laurel-right" aria-hidden="true"><use href="#laurel"/></svg>
+      </footer>
+    </blockquote>
+    {% endfor %}
+  </div>
+  <figcaption>On my Four Favourites, read out on <em>{{ fq.show }}</em>, “{{ fq.episode }}”{% if fq.url != "" %} · <a href="{{ fq.url }}">▶ Listen from {{ fq.time }}</a>{% else %} at {{ fq.time }}{% endif %}</figcaption>
 </figure>
 {% endif %}
 {% endif %}
