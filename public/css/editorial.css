@@ -397,7 +397,7 @@ h1, h2, h3, h4, h5, h6 {
 .praise-text {
   font-family: "Newsreader", Georgia, serif;
   font-style: italic;
-  font-size: 26px;
+  font-size: 21px;
   line-height: 1.25;
   letter-spacing: -0.01em;
   margin: 0 0 14px;
@@ -438,7 +438,7 @@ h1, h2, h3, h4, h5, h6 {
 @media (max-width: 560px) {
   .praise-quotes { grid-template-columns: 1fr; gap: 22px; }
   .praise + .praise { border-left: 0; }
-  .praise-text { font-size: 22px; }
+  .praise-text { font-size: 18px; }
 }
 
 @media (max-width: 560px) {
