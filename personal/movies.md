@@ -46,6 +46,20 @@ A diary of what I've watched, pulled automatically from [Letterboxd](https://let
   </div>
   {% endfor %}
 </div>
+{% assign fq = site.data.favorites_quotes %}
+{% if fq.quotes.size > 0 %}
+<figure class="favorites-praise">
+  {% for q in fq.quotes %}
+  <blockquote>
+    <p>“{{ q.text }}”</p>
+    <cite>{{ q.by }}</cite>
+  </blockquote>
+  {% endfor %}
+  <figcaption>On my Four Favourites, read out on
+    {% if fq.url != "" %}<a href="{{ fq.url }}">{{ fq.show }}, “{{ fq.episode }}” ({{ fq.time }})</a>{% else %}{{ fq.show }}, “{{ fq.episode }}” ({{ fq.time }}){% endif %}
+  </figcaption>
+</figure>
+{% endif %}
 {% endif %}
 
 {% assign movies = site.data.movies | sort: "watched_date" | reverse %}

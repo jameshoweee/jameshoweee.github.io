@@ -369,6 +369,40 @@ h1, h2, h3, h4, h5, h6 {
   text-align: center;
 }
 
+/* Praise for the Four Favourites (from Kermode & Mayo) */
+.favorites-praise {
+  margin: 20px 0 32px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 24px;
+}
+.favorites-praise blockquote {
+  margin: 0;
+  padding: 2px 0 2px 14px;
+  border-left: 3px solid var(--accent);
+  color: var(--ink);
+}
+.favorites-praise blockquote p {
+  margin: 0 0 4px;
+  font-size: 1.05em;
+  font-style: italic;
+}
+.favorites-praise cite {
+  font-style: normal;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.favorites-praise cite::before { content: "— "; }
+.favorites-praise figcaption {
+  grid-column: 1 / -1;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.favorites-praise figcaption a { color: var(--accent); }
+@media (max-width: 560px) {
+  .favorites-praise { grid-template-columns: 1fr; }
+}
+
 @media (max-width: 560px) {
   .favorite-films {
     grid-template-columns: repeat(4, minmax(0, 1fr));

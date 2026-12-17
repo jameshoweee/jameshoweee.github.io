@@ -1,0 +1,12 @@
+# Praise for the Four Favourites, shown under them on /personal/movies.
+# url: link to the episode (with the start time if the link supports it); leave
+# empty to show the episode name without a link.
+show: "Kermode & Mayo's Extra Takes"
+episode: "When is Christmas again?"
+time: "52:50"
+url: ""
+quotes:
+  - text: "That's a very good list."
+    by: Mark Kermode
+  - text: "That's not a bad selection, to be honest."
+    by: Simon Mayo
