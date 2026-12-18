@@ -1,4 +1,11 @@
 ---
+- title: 'Avengers: Doomsday'
+  year: 2026
+  watched_date: '2026-12-18'
+  rating: 4.0
+  liked: true
+  rewatch: false
+  url: https://letterboxd.com/jhowe/film/avengers-doomsday/
 - title: The Marvels
   year: 2023
   watched_date: '2026-12-08'
