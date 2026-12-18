@@ -26660,3 +26660,23 @@ Devs|2020:
   directors: []
   director_genders: []
   countries: []
+'Avengers: Doomsday|2026':
+  match_version: 3
+  tmdb_id: 1003596
+  tmdb_title: 'Avengers: Doomsday'
+  genres:
+  - Science Fiction
+  - Action
+  - Adventure
+  director: Joe Russo
+  director_gender: 2
+  directors:
+  - Joe Russo
+  - Anthony Russo
+  director_genders:
+  - 2
+  - 2
+  poster: https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg
+  runtime: 152
+  countries:
+  - United States
