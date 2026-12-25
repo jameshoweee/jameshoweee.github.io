@@ -1,4 +1,18 @@
 ---
+- title: Harry Potter and the Chamber of Secrets
+  year: 2002
+  watched_date: '2026-12-25'
+  rating: 4.0
+  liked: true
+  rewatch: false
+  url: https://letterboxd.com/jhowe/film/harry-potter-and-the-chamber-of-secrets/
+- title: Elf
+  year: 2003
+  watched_date: '2026-12-24'
+  rating: 3.5
+  liked: true
+  rewatch: false
+  url: https://letterboxd.com/jhowe/film/elf/
 - title: 'Avengers: Doomsday'
   year: 2026
   watched_date: '2026-12-18'
