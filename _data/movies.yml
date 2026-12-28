@@ -1,4 +1,11 @@
 ---
+- title: Harry Potter and the Prisoner of Azkaban
+  year: 2004
+  watched_date: '2026-12-27'
+  rating: 4.5
+  liked: true
+  rewatch: false
+  url: https://letterboxd.com/jhowe/film/harry-potter-and-the-prisoner-of-azkaban/
 - title: Harry Potter and the Chamber of Secrets
   year: 2002
   watched_date: '2026-12-25'
