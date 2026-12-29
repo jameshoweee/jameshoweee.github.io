@@ -26697,3 +26697,22 @@ Digger|2026:
   runtime: 129
   countries:
   - United States
+'Dune: Part Three|2026':
+  match_version: 3
+  tmdb_id: 1170608
+  tmdb_title: 'Dune: Part Three'
+  genres:
+  - Science Fiction
+  - Drama
+  - Action
+  director: Denis Villeneuve
+  director_gender: 2
+  directors:
+  - Denis Villeneuve
+  director_genders:
+  - 2
+  poster: https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg
+  runtime: 151
+  countries:
+  - United States
+  - United Arab Emirates

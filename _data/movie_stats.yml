@@ -1,13 +1,13 @@
 ---
-film_count: '1,489'
-hours_watched: '2,848'
+film_count: '1,490'
+hours_watched: '2,850'
 director_count: '722'
 country_count: '53'
 top_genres:
 - name: Drama
-  count: 635
+  count: 636
 - name: Action
-  count: 466
+  count: 467
 - name: Comedy
   count: 444
 - name: Thriller
@@ -15,7 +15,7 @@ top_genres:
 - name: Adventure
   count: 359
 - name: Science Fiction
-  count: 287
+  count: 288
 - name: Crime
   count: 272
 - name: Romance
