@@ -26680,3 +26680,20 @@ Devs|2020:
   runtime: 152
   countries:
   - United States
+Digger|2026:
+  match_version: 3
+  tmdb_id: 1248832
+  tmdb_title: Digger
+  genres:
+  - Comedy
+  - Drama
+  director: Alejandro G. Iñárritu
+  director_gender: 2
+  directors:
+  - Alejandro G. Iñárritu
+  director_genders:
+  - 2
+  poster: https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg
+  runtime: 129
+  countries:
+  - United States
