@@ -26716,3 +26716,19 @@ Digger|2026:
   countries:
   - United States
   - United Arab Emirates
+'Talladega Nights: The Ballad of Ricky Bobby|2006':
+  match_version: 3
+  tmdb_id: 9718
+  tmdb_title: 'Talladega Nights: The Ballad of Ricky Bobby'
+  genres:
+  - Comedy
+  director: Adam McKay
+  director_gender: 2
+  directors:
+  - Adam McKay
+  director_genders:
+  - 2
+  poster: https://image.tmdb.org/t/p/w500/3iCiTqsmJz1mO85AHzTiHNkRmb6.jpg
+  runtime: 108
+  countries:
+  - United States
